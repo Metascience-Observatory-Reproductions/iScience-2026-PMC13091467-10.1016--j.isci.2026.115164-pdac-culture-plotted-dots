@@ -1,0 +1,474 @@
+panel,quantity,group,culture,dot_in_group,panel_dot,draw_order,color,x_pt,y_pt,value
+A,COQ7 mRNA expression (normalized to control),resected,PDAC020T,1,1,584,black,87.7265,181.6959,1.09325
+A,COQ7 mRNA expression (normalized to control),resected,PDAC020T,2,2,585,black,87.3520,180.4124,1.25326
+A,COQ7 mRNA expression (normalized to control),resected,PDAC020T,3,3,586,black,87.0310,179.0221,1.42657
+A,COQ7 mRNA expression (normalized to control),resected,PDAC021T,4,4,601,black,93.6121,185.1722,0.65991
+A,COQ7 mRNA expression (normalized to control),resected,PDAC021T,5,5,602,black,93.2376,184.1561,0.78658
+A,COQ7 mRNA expression (normalized to control),resected,PDAC021T,6,6,603,black,92.9165,181.7494,1.08658
+A,COQ7 mRNA expression (normalized to control),resected,PDAC025T,7,7,618,black,98.8020,180.7334,1.21324
+A,COQ7 mRNA expression (normalized to control),resected,PDAC025T,8,8,619,black,99.1230,181.1612,1.15991
+A,COQ7 mRNA expression (normalized to control),resected,PDAC025T,9,9,620,black,99.4976,181.4820,1.11992
+A,COQ7 mRNA expression (normalized to control),resected,PDAC056T,10,10,635,black,105.4364,186.6162,0.47990
+A,COQ7 mRNA expression (normalized to control),resected,PDAC056T,11,11,636,black,105.0618,186.1883,0.53325
+A,COQ7 mRNA expression (normalized to control),resected,PDAC056T,12,12,637,black,104.7408,183.7282,0.83992
+A,COQ7 mRNA expression (normalized to control),resected,PDAC079T,13,13,652,black,111.3219,184.6374,0.72658
+A,COQ7 mRNA expression (normalized to control),resected,PDAC079T,14,14,653,black,110.6263,181.2682,1.14658
+A,COQ7 mRNA expression (normalized to control),resected,PDAC079T,15,15,654,black,110.9474,182.3912,1.00659
+A,COQ7 mRNA expression (normalized to control),primary,PDAC003T,1,16,669,black,123.0929,167.5772,2.85326
+A,COQ7 mRNA expression (normalized to control),primary,PDAC003T,2,17,670,black,122.3973,165.5449,3.10660
+A,COQ7 mRNA expression (normalized to control),primary,PDAC003T,3,18,671,black,122.7184,166.0263,3.04659
+A,COQ7 mRNA expression (normalized to control),primary,PDAC014T,4,19,686,black,128.6038,168.9677,2.67992
+A,COQ7 mRNA expression (normalized to control),primary,PDAC014T,5,20,687,black,128.6038,160.2504,3.76659
+A,COQ7 mRNA expression (normalized to control),primary,PDAC014T,6,21,688,black,128.6038,164.1544,3.27993
+A,COQ7 mRNA expression (normalized to control),primary,PDAC036T,7,22,703,black,134.5428,166.6681,2.96658
+A,COQ7 mRNA expression (normalized to control),primary,PDAC036T,8,23,704,black,134.9174,171.4812,2.36659
+A,COQ7 mRNA expression (normalized to control),primary,PDAC036T,9,24,705,black,134.2219,171.4812,2.36659
+A,COQ7 mRNA expression (normalized to control),primary,PDAC052T,10,25,720,black,140.8030,174.1553,2.03325
+A,COQ7 mRNA expression (normalized to control),primary,PDAC052T,11,26,721,black,140.1074,173.2461,2.14659
+A,COQ7 mRNA expression (normalized to control),primary,PDAC052T,12,27,722,black,140.4284,167.6842,2.83992
+A,COQ7 mRNA expression (normalized to control),primary,PDAC054T,13,28,737,black,146.3138,162.5500,3.47993
+A,COQ7 mRNA expression (normalized to control),primary,PDAC054T,14,29,738,black,145.9929,170.9999,2.42659
+A,COQ7 mRNA expression (normalized to control),primary,PDAC054T,15,30,739,black,146.6884,174.4762,1.99325
+A,COQ7 mRNA expression (normalized to control),liver_meta,PDAC013T,1,31,754,black,158.4594,144.9015,5.67994
+A,COQ7 mRNA expression (normalized to control),liver_meta,PDAC013T,2,32,755,black,157.7639,142.8692,5.93329
+A,COQ7 mRNA expression (normalized to control),liver_meta,PDAC013T,3,33,756,black,158.0848,153.1910,4.64660
+A,COQ7 mRNA expression (normalized to control),liver_meta,PDAC031T,4,34,771,black,164.3984,159.9295,3.80660
+A,COQ7 mRNA expression (normalized to control),liver_meta,PDAC031T,5,35,772,black,164.0239,168.6468,2.71992
+A,COQ7 mRNA expression (normalized to control),liver_meta,PDAC031T,6,36,773,black,163.7029,158.1111,4.03327
+A,COQ7 mRNA expression (normalized to control),liver_meta,PDAC073T,7,37,788,black,169.5883,163.1918,3.39993
+A,COQ7 mRNA expression (normalized to control),liver_meta,PDAC073T,8,38,789,black,170.2839,165.3310,3.13326
+A,COQ7 mRNA expression (normalized to control),liver_meta,PDAC073T,9,39,790,black,169.9094,148.4312,5.23994
+A,COQ7 mRNA expression (normalized to control),liver_meta,PDAC089T,10,40,805,black,175.4738,163.4057,3.37326
+A,COQ7 mRNA expression (normalized to control),liver_meta,PDAC089T,11,41,806,black,175.7949,150.4635,4.98660
+A,COQ7 mRNA expression (normalized to control),liver_meta,PDAC089T,12,42,807,black,176.1695,164.5288,3.23326
+B,EPAS1 mRNA expression,resected,PDAC020T,1,1,860,black,194.4887,187.1240,0.91240
+B,EPAS1 mRNA expression,resected,PDAC020T,2,2,861,black,194.8097,187.8723,0.73738
+B,EPAS1 mRNA expression,resected,PDAC020T,3,3,862,black,195.1840,189.7962,0.28739
+B,EPAS1 mRNA expression,resected,PDAC021T,4,4,877,black,200.6930,185.7347,1.23737
+B,EPAS1 mRNA expression,resected,PDAC021T,5,5,878,black,201.0674,190.1168,0.21239
+B,EPAS1 mRNA expression,resected,PDAC021T,6,6,879,black,200.3721,187.9792,0.71239
+B,EPAS1 mRNA expression,resected,PDAC025T,7,7,894,black,206.9508,186.0553,1.16239
+B,EPAS1 mRNA expression,resected,PDAC025T,8,8,895,black,206.5764,185.8949,1.19991
+B,EPAS1 mRNA expression,resected,PDAC025T,9,9,896,black,206.2555,185.2536,1.34990
+B,EPAS1 mRNA expression,resected,PDAC056T,10,10,911,black,212.8875,185.5208,1.28741
+B,EPAS1 mRNA expression,resected,PDAC056T,11,11,912,black,212.5132,185.3605,1.32488
+B,EPAS1 mRNA expression,resected,PDAC056T,12,12,913,black,212.1922,185.3070,1.33741
+B,EPAS1 mRNA expression,resected,PDAC079T,13,13,928,black,218.0754,181.6195,2.19991
+B,EPAS1 mRNA expression,resected,PDAC079T,14,14,929,black,218.3963,182.8486,1.91241
+B,EPAS1 mRNA expression,resected,PDAC079T,15,15,930,black,218.7707,183.5435,1.74989
+B,EPAS1 mRNA expression,primary,PDAC003T,1,16,945,black,229.8421,181.6195,2.19991
+B,EPAS1 mRNA expression,primary,PDAC003T,2,17,946,black,230.1630,182.8486,1.91241
+B,EPAS1 mRNA expression,primary,PDAC003T,3,18,947,black,230.5374,183.5435,1.74989
+B,EPAS1 mRNA expression,primary,PDAC014T,4,19,962,black,236.0463,177.1839,3.23739
+B,EPAS1 mRNA expression,primary,PDAC014T,5,20,963,black,236.0463,165.5869,5.94990
+B,EPAS1 mRNA expression,primary,PDAC014T,6,21,964,black,236.0463,183.0624,1.86241
+B,EPAS1 mRNA expression,primary,PDAC036T,7,22,979,black,241.9832,168.7935,5.19988
+B,EPAS1 mRNA expression,primary,PDAC036T,8,23,980,black,241.9832,164.3043,6.24989
+B,EPAS1 mRNA expression,primary,PDAC036T,9,24,981,black,241.9832,183.3297,1.79990
+B,EPAS1 mRNA expression,primary,PDAC052T,10,25,996,black,247.8666,182.2609,2.04988
+B,EPAS1 mRNA expression,primary,PDAC052T,11,26,997,black,247.8666,170.0761,4.89989
+B,EPAS1 mRNA expression,primary,PDAC052T,12,27,998,black,247.8666,178.3061,2.97491
+B,EPAS1 mRNA expression,primary,PDAC054T,13,28,1013,black,253.4290,155.9674,8.19988
+B,EPAS1 mRNA expression,primary,PDAC054T,14,29,1014,black,253.7499,167.6712,5.46239
+B,EPAS1 mRNA expression,primary,PDAC054T,15,30,1015,black,254.1244,158.9601,7.49990
+B,EPAS1 mRNA expression,liver_meta,PDAC013T,1,31,1030,black,265.5165,181.2989,2.27491
+B,EPAS1 mRNA expression,liver_meta,PDAC013T,2,32,1031,black,265.5165,171.2517,4.62491
+B,EPAS1 mRNA expression,liver_meta,PDAC013T,3,33,1032,black,265.5165,164.0371,6.31240
+B,EPAS1 mRNA expression,liver_meta,PDAC031T,4,34,1047,black,271.8279,158.1584,7.68740
+B,EPAS1 mRNA expression,liver_meta,PDAC031T,5,35,1048,black,271.4535,140.1484,11.89992
+B,EPAS1 mRNA expression,liver_meta,PDAC031T,6,36,1049,black,271.1326,155.0054,8.42490
+B,EPAS1 mRNA expression,liver_meta,PDAC073T,7,37,1064,black,277.3369,135.6059,12.96239
+B,EPAS1 mRNA expression,liver_meta,PDAC073T,8,38,1065,black,277.7113,162.0063,6.78740
+B,EPAS1 mRNA expression,liver_meta,PDAC073T,9,39,1066,black,277.0160,160.0823,7.23741
+B,EPAS1 mRNA expression,liver_meta,PDAC089T,10,40,1081,black,283.2202,151.4247,9.26240
+B,EPAS1 mRNA expression,liver_meta,PDAC089T,11,41,1082,black,283.2202,145.2255,10.71240
+B,EPAS1 mRNA expression,liver_meta,PDAC089T,12,42,1083,black,283.2202,137.4763,12.52490
+C,RAC3 mRNA expression,resected,PDAC020T,1,1,299,black,305.5742,188.8421,0.79924
+C,RAC3 mRNA expression,resected,PDAC020T,2,2,300,black,305.8951,189.1095,0.67423
+C,RAC3 mRNA expression,resected,PDAC020T,3,3,301,black,306.2695,189.8579,0.32427
+C,RAC3 mRNA expression,resected,PDAC021T,4,4,316,black,311.4575,188.2006,1.09920
+C,RAC3 mRNA expression,resected,PDAC021T,5,5,317,black,312.1528,189.9649,0.27423
+C,RAC3 mRNA expression,resected,PDAC021T,6,6,318,black,311.7785,188.7887,0.82424
+C,RAC3 mRNA expression,resected,PDAC025T,7,7,333,black,318.0362,188.3075,1.04921
+C,RAC3 mRNA expression,resected,PDAC025T,8,8,334,black,317.6618,188.0401,1.17427
+C,RAC3 mRNA expression,resected,PDAC025T,9,9,335,black,317.3409,187.8263,1.27423
+C,RAC3 mRNA expression,resected,PDAC056T,10,10,350,black,323.9729,187.7729,1.29919
+C,RAC3 mRNA expression,resected,PDAC056T,11,11,351,black,323.2776,187.5590,1.39919
+C,RAC3 mRNA expression,resected,PDAC056T,12,12,352,black,323.5986,187.6659,1.34920
+C,RAC3 mRNA expression,resected,PDAC079T,13,13,367,black,329.1608,186.2759,1.99916
+C,RAC3 mRNA expression,resected,PDAC079T,14,14,368,black,329.4818,186.6502,1.82416
+C,RAC3 mRNA expression,resected,PDAC079T,15,15,369,black,329.8560,186.9174,1.69919
+C,RAC3 mRNA expression,primary,PDAC003T,1,16,384,black,340.9275,157.8323,15.29890
+C,RAC3 mRNA expression,primary,PDAC003T,2,17,385,black,341.2485,166.5470,11.22402
+C,RAC3 mRNA expression,primary,PDAC003T,3,18,386,black,341.6228,160.4522,14.07389
+C,RAC3 mRNA expression,primary,PDAC014T,4,19,401,black,347.1319,171.4660,8.92399
+C,RAC3 mRNA expression,primary,PDAC014T,5,20,402,black,347.1319,152.3789,17.84878
+C,RAC3 mRNA expression,primary,PDAC014T,6,21,403,black,347.1319,163.8738,12.47398
+C,RAC3 mRNA expression,primary,PDAC036T,7,22,418,black,353.0687,157.1908,15.59886
+C,RAC3 mRNA expression,primary,PDAC036T,8,23,419,black,353.0687,139.4937,23.87368
+C,RAC3 mRNA expression,primary,PDAC036T,9,24,420,black,353.0687,153.3412,17.39884
+C,RAC3 mRNA expression,primary,PDAC052T,10,25,435,black,358.9520,134.6820,26.12358
+C,RAC3 mRNA expression,primary,PDAC052T,11,26,436,black,359.3264,160.8798,13.87392
+C,RAC3 mRNA expression,primary,PDAC052T,12,27,437,black,358.6311,158.5809,14.94887
+C,RAC3 mRNA expression,primary,PDAC054T,13,28,452,black,364.8354,150.0799,18.92379
+C,RAC3 mRNA expression,primary,PDAC054T,14,29,453,black,364.8354,144.8937,21.34875
+C,RAC3 mRNA expression,primary,PDAC054T,15,30,454,black,364.8354,136.9808,25.04868
+C,RAC3 mRNA expression,liver_meta,PDAC013T,1,31,469,black,376.2811,181.5710,4.19909
+C,RAC3 mRNA expression,liver_meta,PDAC013T,2,32,470,black,376.6020,182.2661,3.87409
+C,RAC3 mRNA expression,liver_meta,PDAC013T,3,33,471,black,376.9764,183.1749,3.44911
+C,RAC3 mRNA expression,liver_meta,PDAC031T,4,34,486,black,382.5388,177.5076,6.09906
+C,RAC3 mRNA expression,liver_meta,PDAC031T,5,35,487,black,382.5388,170.3965,9.42408
+C,RAC3 mRNA expression,liver_meta,PDAC031T,6,36,488,black,382.5388,181.9987,3.99910
+C,RAC3 mRNA expression,liver_meta,PDAC073T,7,37,503,black,388.7965,169.6482,9.77398
+C,RAC3 mRNA expression,liver_meta,PDAC073T,8,38,504,black,388.1013,167.1886,10.92403
+C,RAC3 mRNA expression,liver_meta,PDAC073T,9,39,505,black,388.4222,181.7848,4.09912
+C,RAC3 mRNA expression,liver_meta,PDAC089T,10,40,520,black,394.6800,181.3037,4.32408
+C,RAC3 mRNA expression,liver_meta,PDAC089T,11,41,521,black,394.3056,172.1609,8.59907
+C,RAC3 mRNA expression,liver_meta,PDAC089T,12,42,522,black,393.9847,177.8819,5.92404
+D,FHIT mRNA expression (normalized to control),resected,PDAC020T,1,1,1136,black,88.8411,269.5595,1.71752
+D,FHIT mRNA expression (normalized to control),resected,PDAC020T,2,2,1137,black,88.8411,275.7007,1.44002
+D,FHIT mRNA expression (normalized to control),resected,PDAC020T,3,3,1138,black,88.8411,257.9961,2.24002
+D,FHIT mRNA expression (normalized to control),resected,PDAC021T,4,4,1153,black,94.9204,278.4673,1.31501
+D,FHIT mRNA expression (normalized to control),resected,PDAC021T,5,5,1154,black,94.9204,262.0903,2.05502
+D,FHIT mRNA expression (normalized to control),resected,PDAC021T,6,6,1155,black,94.9204,268.0656,1.78502
+D,FHIT mRNA expression (normalized to control),resected,PDAC025T,7,7,1170,black,100.6681,278.9651,1.29251
+D,FHIT mRNA expression (normalized to control),resected,PDAC025T,8,8,1171,black,100.9997,263.0862,2.01002
+D,FHIT mRNA expression (normalized to control),resected,PDAC025T,9,9,1172,black,101.3864,279.6843,1.26002
+D,FHIT mRNA expression (normalized to control),resected,PDAC056T,10,10,1187,black,107.1339,265.6866,1.89252
+D,FHIT mRNA expression (normalized to control),resected,PDAC056T,11,11,1188,black,107.5208,278.5778,1.31001
+D,FHIT mRNA expression (normalized to control),resected,PDAC056T,12,12,1189,black,106.8023,277.8032,1.34501
+D,FHIT mRNA expression (normalized to control),resected,PDAC079T,13,13,1204,black,113.2131,266.0185,1.87752
+D,FHIT mRNA expression (normalized to control),resected,PDAC079T,14,14,1205,black,113.2131,251.7441,2.52253
+D,FHIT mRNA expression (normalized to control),resected,PDAC079T,15,15,1206,black,113.2131,276.6414,1.39751
+D,FHIT mRNA expression (normalized to control),primary,PDAC003T,1,16,1221,black,125.3716,290.3625,0.77751
+D,FHIT mRNA expression (normalized to control),primary,PDAC003T,2,17,1222,black,125.3716,283.2253,1.10001
+D,FHIT mRNA expression (normalized to control),primary,PDAC003T,3,18,1223,black,125.3716,277.5265,1.35752
+D,FHIT mRNA expression (normalized to control),primary,PDAC014T,4,19,1238,black,131.1193,284.1106,1.06001
+D,FHIT mRNA expression (normalized to control),primary,PDAC014T,5,20,1239,black,131.8377,287.3195,0.91501
+D,FHIT mRNA expression (normalized to control),primary,PDAC014T,6,21,1240,black,131.4508,277.0287,1.38001
+D,FHIT mRNA expression (normalized to control),primary,PDAC036T,7,22,1255,black,137.5854,293.5161,0.63501
+D,FHIT mRNA expression (normalized to control),primary,PDAC036T,8,23,1256,black,137.5854,279.1310,1.28501
+D,FHIT mRNA expression (normalized to control),primary,PDAC036T,9,24,1257,black,137.5854,289.2007,0.83001
+D,FHIT mRNA expression (normalized to control),primary,PDAC052T,10,25,1272,black,143.6646,291.7456,0.71501
+D,FHIT mRNA expression (normalized to control),primary,PDAC052T,11,26,1273,black,144.0515,292.2436,0.69251
+D,FHIT mRNA expression (normalized to control),primary,PDAC052T,12,27,1274,black,143.3330,288.8686,0.84501
+D,FHIT mRNA expression (normalized to control),primary,PDAC054T,13,28,1289,black,149.7439,279.8503,1.25251
+D,FHIT mRNA expression (normalized to control),primary,PDAC054T,14,29,1290,black,149.7439,291.0818,0.74501
+D,FHIT mRNA expression (normalized to control),primary,PDAC054T,15,30,1291,black,149.7439,284.0551,1.06251
+D,FHIT mRNA expression (normalized to control),liver_meta,PDAC013T,1,31,1306,black,161.5708,295.2866,0.55501
+D,FHIT mRNA expression (normalized to control),liver_meta,PDAC013T,2,32,1307,black,162.2892,297.6657,0.44751
+D,FHIT mRNA expression (normalized to control),liver_meta,PDAC013T,3,33,1308,black,161.9023,296.1165,0.51751
+D,FHIT mRNA expression (normalized to control),liver_meta,PDAC031T,4,34,1323,black,168.0369,300.3767,0.32501
+D,FHIT mRNA expression (normalized to control),liver_meta,PDAC031T,5,35,1324,black,168.4237,300.4321,0.32250
+D,FHIT mRNA expression (normalized to control),liver_meta,PDAC031T,6,36,1325,black,167.7053,299.1595,0.38001
+D,FHIT mRNA expression (normalized to control),liver_meta,PDAC073T,7,37,1340,black,173.7844,294.9546,0.57001
+D,FHIT mRNA expression (normalized to control),liver_meta,PDAC073T,8,38,1341,black,174.1161,297.1677,0.47001
+D,FHIT mRNA expression (normalized to control),liver_meta,PDAC073T,9,39,1342,black,174.5029,298.1635,0.42501
+D,FHIT mRNA expression (normalized to control),liver_meta,PDAC089T,10,40,1357,black,179.8637,295.7845,0.53251
+D,FHIT mRNA expression (normalized to control),liver_meta,PDAC089T,11,41,1358,black,180.1953,296.9464,0.48001
+D,FHIT mRNA expression (normalized to control),liver_meta,PDAC089T,12,42,1359,black,180.5822,298.2742,0.42001
+E,IL17RD mRNA expression,resected,PDAC020T,1,1,1412,black,197.6888,261.4758,4.32003
+E,IL17RD mRNA expression,resected,PDAC020T,2,2,1413,black,198.3836,264.3140,4.05502
+E,IL17RD mRNA expression,resected,PDAC020T,3,3,1414,black,198.0094,277.9691,2.78001
+E,IL17RD mRNA expression,resected,PDAC021T,4,4,1429,black,203.5679,268.0625,3.70501
+E,IL17RD mRNA expression,resected,PDAC021T,5,5,1430,black,204.2627,269.5083,3.57001
+E,IL17RD mRNA expression,resected,PDAC021T,6,6,1431,black,203.8886,259.0126,4.55003
+E,IL17RD mRNA expression,resected,PDAC025T,7,7,1446,black,209.7678,263.4036,4.14002
+E,IL17RD mRNA expression,resected,PDAC025T,8,8,1447,black,209.7678,276.6304,2.90501
+E,IL17RD mRNA expression,resected,PDAC025T,9,9,1448,black,209.7678,255.9067,4.84003
+E,IL17RD mRNA expression,resected,PDAC056T,10,10,1463,black,215.7004,281.7175,2.43001
+E,IL17RD mRNA expression,resected,PDAC056T,11,11,1464,black,215.7004,272.7212,3.27001
+E,IL17RD mRNA expression,resected,PDAC056T,12,12,1465,black,215.7004,262.6004,4.21502
+E,IL17RD mRNA expression,resected,PDAC079T,13,13,1480,black,221.2587,280.7002,2.52500
+E,IL17RD mRNA expression,resected,PDAC079T,14,14,1481,black,221.5794,270.6329,3.46501
+E,IL17RD mRNA expression,resected,PDAC079T,15,15,1482,black,221.9535,284.0737,2.21001
+E,IL17RD mRNA expression,primary,PDAC003T,1,16,1497,black,233.0170,277.9691,2.78001
+E,IL17RD mRNA expression,primary,PDAC003T,2,17,1498,black,233.3377,275.9879,2.96500
+E,IL17RD mRNA expression,primary,PDAC003T,3,18,1499,black,233.7118,280.0040,2.59000
+E,IL17RD mRNA expression,primary,PDAC014T,4,19,1514,black,238.8962,273.6316,3.18501
+E,IL17RD mRNA expression,primary,PDAC014T,5,20,1515,black,239.2168,285.4125,2.08500
+E,IL17RD mRNA expression,primary,PDAC014T,6,21,1516,black,239.5909,277.4337,2.83000
+E,IL17RD mRNA expression,primary,PDAC036T,7,22,1531,black,244.8287,279.5220,2.63501
+E,IL17RD mRNA expression,primary,PDAC036T,8,23,1532,black,245.1494,279.8434,2.60500
+E,IL17RD mRNA expression,primary,PDAC036T,9,24,1533,black,245.5235,282.4673,2.36000
+E,IL17RD mRNA expression,primary,PDAC052T,10,25,1548,black,251.4027,274.3813,3.11501
+E,IL17RD mRNA expression,primary,PDAC052T,11,26,1549,black,250.7079,272.1858,3.32001
+E,IL17RD mRNA expression,primary,PDAC052T,12,27,1550,black,251.0286,282.0924,2.39500
+E,IL17RD mRNA expression,primary,PDAC054T,13,28,1565,black,257.2819,278.0762,2.77001
+E,IL17RD mRNA expression,primary,PDAC054T,14,29,1566,black,256.9077,290.7675,1.58499
+E,IL17RD mRNA expression,primary,PDAC054T,15,30,1567,black,256.5871,277.2730,2.84500
+E,IL17RD mRNA expression,liver_meta,PDAC013T,1,31,1582,black,269.0402,284.7163,2.15000
+E,IL17RD mRNA expression,liver_meta,PDAC013T,2,32,1583,black,268.6660,279.0402,2.68000
+E,IL17RD mRNA expression,liver_meta,PDAC013T,3,33,1584,black,268.3454,281.8248,2.41999
+E,IL17RD mRNA expression,liver_meta,PDAC031T,4,34,1599,black,274.9728,290.7139,1.58999
+E,IL17RD mRNA expression,liver_meta,PDAC031T,5,35,1600,black,274.2780,289.0539,1.74499
+E,IL17RD mRNA expression,liver_meta,PDAC031T,6,36,1601,black,274.5986,284.3416,2.18499
+E,IL17RD mRNA expression,liver_meta,PDAC073T,7,37,1616,black,280.8519,295.0515,1.18498
+E,IL17RD mRNA expression,liver_meta,PDAC073T,8,38,1617,black,280.4778,287.7687,1.86499
+E,IL17RD mRNA expression,liver_meta,PDAC073T,9,39,1618,black,280.1571,292.6418,1.40998
+E,IL17RD mRNA expression,liver_meta,PDAC089T,10,40,1633,black,286.0364,293.4450,1.33498
+E,IL17RD mRNA expression,liver_meta,PDAC089T,11,41,1634,black,286.7312,294.4089,1.24499
+E,IL17RD mRNA expression,liver_meta,PDAC089T,12,42,1635,black,286.3569,282.7351,2.33500
+F,B2M mRNA expression,resected,PDAC020T,1,1,31,black,308.6824,279.0795,3.51333
+F,B2M mRNA expression,resected,PDAC020T,2,2,32,black,307.9871,275.2828,3.98666
+F,B2M mRNA expression,resected,PDAC020T,3,3,33,black,308.3081,270.6839,4.56000
+F,B2M mRNA expression,resected,PDAC021T,4,4,48,black,314.1914,255.2827,6.48001
+F,B2M mRNA expression,resected,PDAC021T,5,5,49,black,314.1914,280.6303,3.32000
+F,B2M mRNA expression,resected,PDAC021T,6,6,50,black,314.1914,268.8121,4.79334
+F,B2M mRNA expression,resected,PDAC025T,7,7,65,black,320.0748,265.6036,5.19334
+F,B2M mRNA expression,resected,PDAC025T,8,8,66,black,319.7538,254.8548,6.53335
+F,B2M mRNA expression,resected,PDAC025T,9,9,67,black,320.4491,256.9404,6.27335
+F,B2M mRNA expression,resected,PDAC056T,10,10,82,black,326.0116,255.4965,6.45335
+F,B2M mRNA expression,resected,PDAC056T,11,11,83,black,326.0116,274.2667,4.11333
+F,B2M mRNA expression,resected,PDAC056T,12,12,84,black,326.0116,269.8817,4.66000
+F,B2M mRNA expression,resected,PDAC079T,13,13,99,black,331.8948,271.6999,4.43334
+F,B2M mRNA expression,resected,PDAC079T,14,14,100,black,332.2691,254.8548,6.53335
+F,B2M mRNA expression,resected,PDAC079T,15,15,101,black,331.5738,252.5018,6.82668
+F,B2M mRNA expression,primary,PDAC003T,1,16,116,black,344.0357,300.0423,0.89998
+F,B2M mRNA expression,primary,PDAC003T,2,17,117,black,343.6615,299.8820,0.91997
+F,B2M mRNA expression,primary,PDAC003T,3,18,118,black,343.3404,299.4005,0.97999
+F,B2M mRNA expression,primary,PDAC014T,4,19,133,black,349.9193,299.4005,0.97999
+F,B2M mRNA expression,primary,PDAC014T,5,20,134,black,349.5448,297.3685,1.23332
+F,B2M mRNA expression,primary,PDAC014T,6,21,135,black,349.2239,296.5664,1.33331
+F,B2M mRNA expression,primary,PDAC036T,7,22,150,black,355.4817,299.1867,1.00664
+F,B2M mRNA expression,primary,PDAC036T,8,23,151,black,355.8559,301.2189,0.75330
+F,B2M mRNA expression,primary,PDAC036T,9,24,152,black,355.1607,297.9033,1.16664
+F,B2M mRNA expression,primary,PDAC052T,10,25,167,black,361.7394,298.3311,1.11331
+F,B2M mRNA expression,primary,PDAC052T,11,26,168,black,361.0442,296.7268,1.31332
+F,B2M mRNA expression,primary,PDAC052T,12,27,169,black,361.3649,293.6252,1.69997
+F,B2M mRNA expression,primary,PDAC054T,13,28,184,black,366.9273,295.7642,1.43332
+F,B2M mRNA expression,primary,PDAC054T,14,29,185,black,367.6226,297.1547,1.25997
+F,B2M mRNA expression,primary,PDAC054T,15,30,186,black,367.2484,296.2990,1.36664
+F,B2M mRNA expression,liver_meta,PDAC013T,1,31,201,black,379.0151,270.6839,4.56000
+F,B2M mRNA expression,liver_meta,PDAC013T,2,32,202,black,379.0151,286.6732,2.56666
+F,B2M mRNA expression,liver_meta,PDAC013T,3,33,203,black,379.0151,264.9618,5.27334
+F,B2M mRNA expression,liver_meta,PDAC031T,4,34,218,black,385.3263,268.0099,4.89335
+F,B2M mRNA expression,liver_meta,PDAC031T,5,35,219,black,384.6310,265.6036,5.19334
+F,B2M mRNA expression,liver_meta,PDAC031T,6,36,220,black,384.9518,267.5822,4.94667
+F,B2M mRNA expression,liver_meta,PDAC073T,7,37,235,black,391.2095,277.9566,3.65333
+F,B2M mRNA expression,liver_meta,PDAC073T,8,38,236,black,390.5142,277.7962,3.67332
+F,B2M mRNA expression,liver_meta,PDAC073T,9,39,237,black,390.8353,285.3898,2.72665
+F,B2M mRNA expression,liver_meta,PDAC089T,10,40,252,black,396.7186,271.7533,4.42667
+F,B2M mRNA expression,liver_meta,PDAC089T,11,41,253,black,397.0930,286.4593,2.59333
+F,B2M mRNA expression,liver_meta,PDAC089T,12,42,254,black,396.3977,286.2990,2.61331
+G,invasion of cell number,resected,PDAC020T,1,1,1688,black,89.0878,410.0347,231.66750
+G,invasion of cell number,resected,PDAC020T,2,2,1689,black,88.3840,409.1696,245.00015
+G,invasion of cell number,resected,PDAC020T,3,3,1690,black,88.7088,409.2776,243.33583
+G,invasion of cell number,resected,PDAC021T,4,4,1705,black,94.3390,404.2487,320.83554
+G,invasion of cell number,resected,PDAC021T,5,5,1706,black,95.0428,405.9250,295.00277
+G,invasion of cell number,resected,PDAC021T,6,6,1707,black,94.6639,405.7087,298.33613
+G,invasion of cell number,resected,PDAC025T,7,7,1722,black,100.6189,414.9555,155.83413
+G,invasion of cell number,resected,PDAC025T,8,8,1723,black,100.9978,415.7665,143.33542
+G,invasion of cell number,resected,PDAC025T,9,9,1724,black,100.2941,414.1443,168.33577
+G,invasion of cell number,resected,PDAC056T,10,10,1739,black,106.3030,409.7101,236.66974
+G,invasion of cell number,resected,PDAC056T,11,11,1740,black,107.0068,410.7917,220.00232
+G,invasion of cell number,resected,PDAC056T,12,12,1741,black,106.6279,410.5753,223.33617
+G,invasion of cell number,resected,PDAC079T,13,13,1756,black,112.5829,412.0354,200.83574
+G,invasion of cell number,resected,PDAC079T,14,14,1757,black,112.9619,413.3332,180.83529
+G,invasion of cell number,resected,PDAC079T,15,15,1758,black,112.2580,410.7376,220.83501
+G,invasion of cell number,primary,PDAC003T,1,16,1773,black,124.1680,394.7856,466.67089
+G,invasion of cell number,primary,PDAC003T,2,17,1774,black,124.8718,397.5975,423.33764
+G,invasion of cell number,primary,PDAC003T,3,18,1775,black,124.4929,392.2980,505.00688
+G,invasion of cell number,primary,PDAC014T,4,19,1790,black,130.1231,368.2348,875.84362
+G,invasion of cell number,primary,PDAC014T,5,20,1791,black,130.4479,363.7466,945.01164
+G,invasion of cell number,primary,PDAC014T,6,21,1792,black,130.8269,371.6415,823.34318
+G,invasion of cell number,primary,PDAC036T,7,22,1807,black,136.1324,395.3263,458.33918
+G,invasion of cell number,primary,PDAC036T,8,23,1808,black,136.8360,398.0841,415.83867
+G,invasion of cell number,primary,PDAC036T,9,24,1809,black,136.4571,397.8137,420.00585
+G,invasion of cell number,primary,PDAC052T,10,25,1824,black,142.0874,388.5129,563.33975
+G,invasion of cell number,primary,PDAC052T,11,26,1825,black,142.7911,391.4871,517.50495
+G,invasion of cell number,primary,PDAC052T,12,27,1826,black,142.4122,386.6203,592.50680
+G,invasion of cell number,primary,PDAC054T,13,28,1841,black,148.7462,385.3766,611.67286
+G,invasion of cell number,primary,PDAC054T,14,29,1842,black,148.0424,382.7268,652.50841
+G,invasion of cell number,primary,PDAC054T,15,30,1843,black,148.3673,383.1053,646.67504
+G,invasion of cell number,liver_meta,PDAC013T,1,31,1858,black,160.6562,387.5396,578.33879
+G,invasion of cell number,liver_meta,PDAC013T,2,32,1859,black,160.2772,384.8358,620.00705
+G,invasion of cell number,liver_meta,PDAC013T,3,33,1860,black,159.9524,384.3492,627.50634
+G,invasion of cell number,liver_meta,PDAC031T,4,34,1875,black,165.9615,379.5906,700.84089
+G,invasion of cell number,liver_meta,PDAC031T,5,35,1876,black,166.6653,382.4024,657.50815
+G,invasion of cell number,liver_meta,PDAC031T,6,36,1877,black,166.2864,376.9950,740.84186
+G,invasion of cell number,liver_meta,PDAC073T,7,37,1892,black,172.6204,381.3750,673.34146
+G,invasion of cell number,liver_meta,PDAC073T,8,38,1893,black,171.9166,377.9683,725.84126
+G,invasion of cell number,liver_meta,PDAC073T,9,39,1894,black,172.2414,377.0490,740.00945
+G,invasion of cell number,liver_meta,PDAC089T,10,40,1909,black,178.1963,409.6022,238.33343
+G,invasion of cell number,liver_meta,PDAC089T,11,41,1910,black,177.8716,408.6828,252.50257
+G,invasion of cell number,liver_meta,PDAC089T,12,42,1911,black,178.5754,410.9539,217.50184
+H,cellROS (Relative Fluorescence Units),resected,PDAC020T,1,1,2248,black,439.2915,179.8465,157.46495
+H,cellROS (Relative Fluorescence Units),resected,PDAC020T,2,2,2249,black,439.6150,180.1744,152.46669
+H,cellROS (Relative Fluorescence Units),resected,PDAC020T,3,3,2250,black,439.9925,180.3384,149.96723
+H,cellROS (Relative Fluorescence Units),resected,PDAC021T,4,4,2265,black,445.9236,188.3749,27.47055
+H,cellROS (Relative Fluorescence Units),resected,PDAC021T,5,5,2266,black,445.2226,187.4454,41.63807
+H,cellROS (Relative Fluorescence Units),resected,PDAC021T,6,6,2267,black,445.5463,187.8828,34.97173
+H,cellROS (Relative Fluorescence Units),resected,PDAC025T,7,7,2282,black,451.1537,180.4478,148.29994
+H,cellROS (Relative Fluorescence Units),resected,PDAC025T,8,8,2283,black,451.4772,180.6665,144.96567
+H,cellROS (Relative Fluorescence Units),resected,PDAC025T,9,9,2284,black,451.8546,180.9945,139.96631
+H,cellROS (Relative Fluorescence Units),resected,PDAC056T,10,10,2299,black,457.8397,189.4136,11.63809
+H,cellROS (Relative Fluorescence Units),resected,PDAC056T,11,11,2300,black,457.4623,184.7120,83.30279
+H,cellROS (Relative Fluorescence Units),resected,PDAC056T,12,12,2301,black,457.1388,188.9763,18.30396
+H,cellROS (Relative Fluorescence Units),resected,PDAC079T,13,13,2316,black,463.3935,187.8828,34.97173
+H,cellROS (Relative Fluorescence Units),resected,PDAC079T,14,14,2317,black,463.7709,188.2109,29.97110
+H,cellROS (Relative Fluorescence Units),resected,PDAC079T,15,15,2318,black,463.0699,187.0082,48.30334
+H,cellROS (Relative Fluorescence Units),primary,PDAC003T,1,16,2333,black,475.6334,180.3384,149.96723
+H,cellROS (Relative Fluorescence Units),primary,PDAC003T,2,17,2334,black,475.2559,179.1904,167.46560
+H,cellROS (Relative Fluorescence Units),primary,PDAC003T,3,18,2335,black,474.9323,177.6595,190.79956
+H,cellROS (Relative Fluorescence Units),primary,PDAC014T,4,19,2350,black,481.1870,174.1060,244.96441
+H,cellROS (Relative Fluorescence Units),primary,PDAC014T,5,20,2351,black,481.5645,175.6914,220.79783
+H,cellROS (Relative Fluorescence Units),primary,PDAC014T,6,21,2352,black,480.8636,172.1378,274.96396
+H,cellROS (Relative Fluorescence Units),primary,PDAC036T,7,22,2367,black,486.8486,173.9419,247.46542
+H,cellROS (Relative Fluorescence Units),primary,PDAC036T,8,23,2368,black,487.5496,176.2928,211.63203
+H,cellROS (Relative Fluorescence Units),primary,PDAC036T,9,24,2369,black,487.1722,180.7758,143.30041
+H,cellROS (Relative Fluorescence Units),primary,PDAC052T,10,25,2384,black,492.7799,174.8714,233.29743
+H,cellROS (Relative Fluorescence Units),primary,PDAC052T,11,26,2385,black,493.1033,182.5252,116.63438
+H,cellROS (Relative Fluorescence Units),primary,PDAC052T,12,27,2386,black,493.4809,176.2381,212.46560
+H,cellROS (Relative Fluorescence Units),primary,PDAC054T,13,28,2401,black,498.7111,173.3954,255.79548
+H,cellROS (Relative Fluorescence Units),primary,PDAC054T,14,29,2402,black,499.4119,176.6209,206.63106
+H,cellROS (Relative Fluorescence Units),primary,PDAC054T,15,30,2403,black,499.0346,174.2700,242.46339
+H,cellROS (Relative Fluorescence Units),liver_meta,PDAC013T,1,31,2418,black,510.8970,146.1146,671.62106
+H,cellROS (Relative Fluorescence Units),liver_meta,PDAC013T,2,32,2419,black,510.8970,130.9161,903.28318
+H,cellROS (Relative Fluorescence Units),liver_meta,PDAC013T,3,33,2420,black,510.8970,139.1168,778.28459
+H,cellROS (Relative Fluorescence Units),liver_meta,PDAC031T,4,34,2435,black,516.8821,163.2265,410.79358
+H,cellROS (Relative Fluorescence Units),liver_meta,PDAC031T,5,35,2436,black,517.2595,154.0418,550.79140
+H,cellROS (Relative Fluorescence Units),liver_meta,PDAC031T,6,36,2437,black,516.5584,152.6751,571.62355
+H,cellROS (Relative Fluorescence Units),liver_meta,PDAC073T,7,37,2452,black,522.4898,151.4175,590.79156
+H,cellROS (Relative Fluorescence Units),liver_meta,PDAC073T,8,38,2453,black,522.8132,152.7845,569.95594
+H,cellROS (Relative Fluorescence Units),liver_meta,PDAC073T,9,39,2454,black,523.1908,154.3700,545.78890
+H,cellROS (Relative Fluorescence Units),liver_meta,PDAC089T,10,40,2469,black,528.7445,152.1284,579.95548
+H,cellROS (Relative Fluorescence Units),liver_meta,PDAC089T,11,41,2470,black,529.1218,152.1284,579.95548
+H,cellROS (Relative Fluorescence Units),liver_meta,PDAC089T,12,42,2471,black,528.4208,149.9415,613.28977
+I,mitoROS (Relative Fluorescence Units),resected,PDAC020T,1,1,1956,black,441.5263,298.4182,191.64918
+I,mitoROS (Relative Fluorescence Units),resected,PDAC020T,2,2,1957,black,441.2038,296.3775,254.98329
+I,mitoROS (Relative Fluorescence Units),resected,PDAC020T,3,3,1958,black,441.9026,298.7941,179.98229
+I,mitoROS (Relative Fluorescence Units),resected,PDAC021T,4,4,1973,black,447.4384,299.8144,148.31426
+I,mitoROS (Relative Fluorescence Units),resected,PDAC021T,5,5,1974,black,447.8146,300.8884,114.98439
+I,mitoROS (Relative Fluorescence Units),resected,PDAC021T,6,6,1975,black,447.1159,299.3311,163.31605
+I,mitoROS (Relative Fluorescence Units),resected,PDAC025T,7,7,1990,black,453.7264,299.1700,168.31508
+I,mitoROS (Relative Fluorescence Units),resected,PDAC025T,8,8,1991,black,453.3503,298.4718,189.98346
+I,mitoROS (Relative Fluorescence Units),resected,PDAC025T,9,9,1992,black,453.0278,298.1497,199.98216
+I,mitoROS (Relative Fluorescence Units),resected,PDAC056T,10,10,2007,black,458.9936,301.2106,104.98282
+I,mitoROS (Relative Fluorescence Units),resected,PDAC056T,11,11,2008,black,459.3161,301.4792,96.64670
+I,mitoROS (Relative Fluorescence Units),resected,PDAC056T,12,12,2009,black,459.6922,302.1773,74.98015
+I,mitoROS (Relative Fluorescence Units),resected,PDAC079T,13,13,2024,black,465.2282,300.1902,136.65273
+I,mitoROS (Relative Fluorescence Units),resected,PDAC079T,14,14,2025,black,465.6042,300.6735,121.65127
+I,mitoROS (Relative Fluorescence Units),resected,PDAC079T,15,15,2026,black,464.9056,299.5996,154.98117
+I,mitoROS (Relative Fluorescence Units),primary,PDAC003T,1,16,2041,black,477.0522,290.1481,448.32080
+I,mitoROS (Relative Fluorescence Units),primary,PDAC003T,2,17,2042,black,477.4284,294.2294,321.65322
+I,mitoROS (Relative Fluorescence Units),primary,PDAC003T,3,18,2043,black,476.7297,291.1147,418.31848
+I,mitoROS (Relative Fluorescence Units),primary,PDAC014T,4,19,2058,black,482.9643,289.0740,481.65612
+I,mitoROS (Relative Fluorescence Units),primary,PDAC014T,5,20,2059,black,483.3405,291.7053,399.98847
+I,mitoROS (Relative Fluorescence Units),primary,PDAC014T,6,21,2060,black,482.6417,288.5370,498.32037
+I,mitoROS (Relative Fluorescence Units),primary,PDAC036T,7,22,2075,black,488.6076,292.1350,386.65495
+I,mitoROS (Relative Fluorescence Units),primary,PDAC036T,8,23,2076,black,488.9300,291.5443,404.98622
+I,mitoROS (Relative Fluorescence Units),primary,PDAC036T,9,24,2077,black,489.3063,295.8405,271.65110
+I,mitoROS (Relative Fluorescence Units),primary,PDAC052T,10,25,2092,black,495.2184,295.8405,271.65110
+I,mitoROS (Relative Fluorescence Units),primary,PDAC052T,11,26,2093,black,494.8421,294.6053,309.98602
+I,mitoROS (Relative Fluorescence Units),primary,PDAC052T,12,27,2094,black,494.5197,294.2294,321.65322
+I,mitoROS (Relative Fluorescence Units),primary,PDAC054T,13,28,2109,black,500.4317,292.4036,378.31818
+I,mitoROS (Relative Fluorescence Units),primary,PDAC054T,14,29,2110,black,500.7541,293.3165,349.98343
+I,mitoROS (Relative Fluorescence Units),primary,PDAC054T,15,30,2111,black,501.1304,293.4776,344.98444
+I,mitoROS (Relative Fluorescence Units),liver_meta,PDAC013T,1,31,2126,black,512.5783,252.3955,1620.00967
+I,mitoROS (Relative Fluorescence Units),liver_meta,PDAC013T,2,32,2127,black,512.5783,265.2840,1220.00383
+I,mitoROS (Relative Fluorescence Units),liver_meta,PDAC013T,3,33,2128,black,512.5783,248.2604,1748.34642
+I,mitoROS (Relative Fluorescence Units),liver_meta,PDAC031T,4,34,2143,black,518.2215,272.3726,999.99919
+I,mitoROS (Relative Fluorescence Units),liver_meta,PDAC031T,5,35,2144,black,518.9203,274.6282,929.99635
+I,mitoROS (Relative Fluorescence Units),liver_meta,PDAC031T,6,36,2145,black,518.5441,273.3930,968.33217
+I,mitoROS (Relative Fluorescence Units),liver_meta,PDAC073T,7,37,2160,black,524.4561,266.5728,1180.00414
+I,mitoROS (Relative Fluorescence Units),liver_meta,PDAC073T,8,38,2161,black,524.4561,273.1782,974.99720
+I,mitoROS (Relative Fluorescence Units),liver_meta,PDAC073T,9,39,2162,black,524.4561,277.4744,841.66085
+I,mitoROS (Relative Fluorescence Units),liver_meta,PDAC089T,10,40,2177,black,530.3682,268.7746,1111.66667
+I,mitoROS (Relative Fluorescence Units),liver_meta,PDAC089T,11,41,2178,black,530.3682,264.8543,1233.33865
+I,mitoROS (Relative Fluorescence Units),liver_meta,PDAC089T,12,42,2179,black,530.3682,275.0578,916.66272
+J,"living cells (red: control, cyan: with oligomycin)",,,1,1,2729,red,210.9096,397.9404,6300.07290
+J,"living cells (red: control, cyan: with oligomycin)",,,2,2,2731,red,210.9096,387.3906,8700.15621
+J,"living cells (red: control, cyan: with oligomycin)",,,3,3,2733,red,210.9096,390.0283,8100.07290
+J,"living cells (red: control, cyan: with oligomycin)",,,4,4,2740,red,216.9595,384.3139,9400.10761
+J,"living cells (red: control, cyan: with oligomycin)",,,5,5,2742,red,216.9595,386.5117,8900.10067
+J,"living cells (red: control, cyan: with oligomycin)",,,6,6,2744,red,216.9595,389.5888,8200.06248
+J,"living cells (red: control, cyan: with oligomycin)",,,7,7,2751,red,223.0093,385.1933,9200.04166
+J,"living cells (red: control, cyan: with oligomycin)",,,8,8,2753,red,223.0093,388.2695,8500.20481
+J,"living cells (red: control, cyan: with oligomycin)",,,9,9,2755,red,223.0093,394.8633,7000.11108
+J,"living cells (red: control, cyan: with oligomycin)",,,10,10,2762,red,229.0586,379.4785,10500.16315
+J,"living cells (red: control, cyan: with oligomycin)",,,11,11,2764,red,229.0586,382.5556,9800.11803
+J,"living cells (red: control, cyan: with oligomycin)",,,12,12,2766,red,229.0586,384.7539,9300.00347
+J,"living cells (red: control, cyan: with oligomycin)",,,13,13,2773,red,235.1621,394.4238,7100.10067
+J,"living cells (red: control, cyan: with oligomycin)",,,14,14,2775,red,235.1621,392.2255,7600.21523
+J,"living cells (red: control, cyan: with oligomycin)",,,15,15,2777,red,235.1621,393.1049,7400.14927
+J,"living cells (red: control, cyan: with oligomycin)",,,16,16,2784,red,247.2612,376.2919,11225.11195
+J,"living cells (red: control, cyan: with oligomycin)",,,17,17,2786,red,247.2612,370.7978,12475.02343
+J,"living cells (red: control, cyan: with oligomycin)",,,18,18,2788,red,247.2612,368.5449,12987.55858
+J,"living cells (red: control, cyan: with oligomycin)",,,19,19,2795,red,253.3110,377.9951,10837.63668
+J,"living cells (red: control, cyan: with oligomycin)",,,20,20,2797,red,253.3110,382.0058,9925.19874
+J,"living cells (red: control, cyan: with oligomycin)",,,21,21,2799,red,253.3110,382.7207,9762.55771
+J,"living cells (red: control, cyan: with oligomycin)",,,22,22,2806,red,259.4140,387.9951,8562.63408
+J,"living cells (red: control, cyan: with oligomycin)",,,23,23,2808,red,259.4140,389.8633,8137.61239
+J,"living cells (red: control, cyan: with oligomycin)",,,24,24,2810,red,259.4140,385.9619,9025.18832
+J,"living cells (red: control, cyan: with oligomycin)",,,25,25,2817,red,265.4638,377.3906,10975.15881
+J,"living cells (red: control, cyan: with oligomycin)",,,26,26,2819,red,265.4638,370.0830,12637.63668
+J,"living cells (red: control, cyan: with oligomycin)",,,27,27,2821,red,265.4638,367.8310,13149.97049
+J,"living cells (red: control, cyan: with oligomycin)",,,28,28,2828,red,271.5132,375.6875,11362.61325
+J,"living cells (red: control, cyan: with oligomycin)",,,29,29,2830,red,271.5132,373.5449,11850.05033
+J,"living cells (red: control, cyan: with oligomycin)",,,30,30,2832,red,271.5132,369.2041,12837.58808
+J,"living cells (red: control, cyan: with oligomycin)",,,31,31,2839,red,283.6128,387.0058,8787.69743
+J,"living cells (red: control, cyan: with oligomycin)",,,32,32,2841,red,283.6128,389.4238,8237.60197
+J,"living cells (red: control, cyan: with oligomycin)",,,33,33,2843,red,283.6128,386.3466,8937.66793
+J,"living cells (red: control, cyan: with oligomycin)",,,34,34,2850,red,289.7158,374.5342,11624.98698
+J,"living cells (red: control, cyan: with oligomycin)",,,35,35,2852,red,289.7158,372.6108,12062.56465
+J,"living cells (red: control, cyan: with oligomycin)",,,36,36,2854,red,289.7158,367.1162,13312.59069
+J,"living cells (red: control, cyan: with oligomycin)",,,37,37,2861,red,295.7656,385.9072,9037.62974
+J,"living cells (red: control, cyan: with oligomycin)",,,38,38,2863,red,295.7656,383.4897,9587.61065
+J,"living cells (red: control, cyan: with oligomycin)",,,39,39,2865,red,295.7656,384.9179,9262.69309
+J,"living cells (red: control, cyan: with oligomycin)",,,40,40,2872,red,301.8149,392.7207,7487.55511
+J,"living cells (red: control, cyan: with oligomycin)",,,41,41,2874,red,301.8149,393.3247,7350.14753
+J,"living cells (red: control, cyan: with oligomycin)",,,42,42,2876,red,301.8149,394.5332,7075.21089
+J,"living cells (red: control, cyan: with oligomycin)",,,43,43,2581,cyan,213.1582,402.3359,5300.09373
+J,"living cells (red: control, cyan: with oligomycin)",,,44,44,2583,cyan,213.1582,408.2695,3950.19961
+J,"living cells (red: control, cyan: with oligomycin)",,,45,45,2585,cyan,213.1582,405.6875,4537.60544
+J,"living cells (red: control, cyan: with oligomycin)",,,46,46,2592,cyan,219.2617,423.5459,474.81515
+J,"living cells (red: control, cyan: with oligomycin)",,,47,47,2594,cyan,219.2617,421.6225,912.39282
+J,"living cells (red: control, cyan: with oligomycin)",,,48,48,2601,cyan,225.3110,409.9726,3562.74517
+J,"living cells (red: control, cyan: with oligomycin)",,,49,49,2603,cyan,225.3110,408.9287,3800.23606
+J,"living cells (red: control, cyan: with oligomycin)",,,50,50,2605,cyan,225.3110,408.6543,3862.65838
+J,"living cells (red: control, cyan: with oligomycin)",,,51,51,2612,cyan,231.3608,405.4678,4587.58635
+J,"living cells (red: control, cyan: with oligomycin)",,,52,52,2614,cyan,231.3608,406.5112,4350.21002
+J,"living cells (red: control, cyan: with oligomycin)",,,53,53,2616,cyan,231.3608,406.8955,4262.78335
+J,"living cells (red: control, cyan: with oligomycin)",,,54,54,2623,cyan,237.4106,414.2031,2600.30548
+J,"living cells (red: control, cyan: with oligomycin)",,,55,55,2625,cyan,237.4106,413.5439,2750.27598
+J,"living cells (red: control, cyan: with oligomycin)",,,56,56,2632,cyan,249.5635,422.1718,787.42667
+J,"living cells (red: control, cyan: with oligomycin)",,,57,57,2634,cyan,249.5635,422.4467,724.88284
+J,"living cells (red: control, cyan: with oligomycin)",,,58,58,2641,cyan,255.6128,415.7422,2250.16142
+J,"living cells (red: control, cyan: with oligomycin)",,,59,59,2643,cyan,255.6128,416.4013,2100.21176
+J,"living cells (red: control, cyan: with oligomycin)",,,60,60,2645,cyan,255.6128,415.0273,2412.79550
+J,"living cells (red: control, cyan: with oligomycin)",,,61,61,2652,cyan,261.6626,420.2475,1225.19874
+J,"living cells (red: control, cyan: with oligomycin)",,,62,62,2654,cyan,261.6626,420.7427,1112.54556
+J,"living cells (red: control, cyan: with oligomycin)",,,63,63,2656,cyan,261.6626,420.5776,1150.10588
+J,"living cells (red: control, cyan: with oligomycin)",,,64,64,2663,cyan,267.7124,415.0825,2400.23953
+J,"living cells (red: control, cyan: with oligomycin)",,,65,65,2665,cyan,267.7124,415.8515,2225.29247
+J,"living cells (red: control, cyan: with oligomycin)",,,66,66,2667,cyan,267.7124,414.5878,2512.78509
+J,"living cells (red: control, cyan: with oligomycin)",,,67,67,2674,cyan,273.7617,417.7744,1787.83629
+J,"living cells (red: control, cyan: with oligomycin)",,,68,68,2676,cyan,273.7617,418.2143,1687.75298
+J,"living cells (red: control, cyan: with oligomycin)",,,69,69,2678,cyan,273.7617,418.4892,1625.21610
+J,"living cells (red: control, cyan: with oligomycin)",,,70,70,2685,cyan,285.9145,414.8076,2462.78335
+J,"living cells (red: control, cyan: with oligomycin)",,,71,71,2687,cyan,285.9145,413.9287,2662.72781
+J,"living cells (red: control, cyan: with oligomycin)",,,72,72,2689,cyan,285.9145,415.4668,2312.81286
+J,"living cells (red: control, cyan: with oligomycin)",,,73,73,2696,cyan,291.9643,421.4028,962.37373
+J,"living cells (red: control, cyan: with oligomycin)",,,74,74,2698,cyan,291.9643,423.3261,524.81689
+J,"living cells (red: control, cyan: with oligomycin)",,,75,75,2700,cyan,291.9643,422.5014,712.44142
+J,"living cells (red: control, cyan: with oligomycin)",,,76,76,2707,cyan,298.0141,416.2363,2137.75124
+J,"living cells (red: control, cyan: with oligomycin)",,,77,77,2709,cyan,298.0141,415.6865,2262.83195
+J,"living cells (red: control, cyan: with oligomycin)",,,78,78,2711,cyan,298.0141,415.3574,2337.70264
+J,"living cells (red: control, cyan: with oligomycin)",,,79,79,2718,cyan,304.1172,420.8520,1087.67661
+J,"living cells (red: control, cyan: with oligomycin)",,,80,80,2720,cyan,304.1172,420.6323,1137.65752
+J,"living cells (red: control, cyan: with oligomycin)",,,81,81,2722,cyan,304.1172,420.6323,1137.65752
+K,percentage of living cells (after oligomycin),resected,PDAC020T,1,1,2491,red,394.8566,398.4155,40.16657
+K,percentage of living cells (after oligomycin),resected,PDAC021T,2,2,2494,red,400.9777,364.4267,91.08422
+K,percentage of living cells (after oligomycin),resected,PDAC025T,3,3,2497,red,407.0993,388.8476,54.50001
+K,percentage of living cells (after oligomycin),resected,PDAC056T,4,4,2500,red,413.2760,388.2910,55.33381
+K,percentage of living cells (after oligomycin),resected,PDAC079T,5,5,2503,red,419.3976,383.1181,63.08320
+K,percentage of living cells (after oligomycin),primary,PDAC003T,6,6,2506,red,431.6398,362.5356,93.91724
+K,percentage of living cells (after oligomycin),primary,PDAC014T,7,7,2509,red,437.7609,373.3271,77.75080
+K,percentage of living cells (after oligomycin),primary,PDAC036T,8,8,2512,red,443.9376,367.5976,86.33398
+K,percentage of living cells (after oligomycin),primary,PDAC052T,9,9,2515,red,450.0587,371.4917,80.50038
+K,percentage of living cells (after oligomycin),primary,PDAC054T,10,10,2518,red,456.1798,367.9316,85.83365
+K,percentage of living cells (after oligomycin),liver_meta,PDAC013T,11,11,2521,red,468.4225,377.6665,71.25009
+K,percentage of living cells (after oligomycin),liver_meta,PDAC031T,12,12,2524,red,474.5998,362.4799,94.00067
+K,percentage of living cells (after oligomycin),liver_meta,PDAC073T,13,13,2527,red,480.7208,374.6626,75.75015
+K,percentage of living cells (after oligomycin),liver_meta,PDAC089T,14,14,2530,red,486.8419,368.7656,84.58424
